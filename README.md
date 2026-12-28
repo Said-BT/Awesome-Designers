@@ -69,6 +69,7 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 
 ### UI/UX and Interface Design
 
+- 🆓 [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) — native desktop interface design app that opens and saves .fig files and lets a coding agent edit the open file through a built-in MCP server.
 - 🆓 [Penpot](https://penpot.app/) — open-source design and prototyping platform.
 - 💎 [Figma](https://www.figma.com/) — collaborative interface design, prototyping, and design systems.
 - 💎 [Framer](https://www.framer.com/) — visual website design and publishing.
@@ -360,6 +361,7 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 - 🆓 [BP&O](https://bpando.org/) — branding, packaging, and visual identity inspiration.
 - 🆓 [Logo Design Love](https://www.logodesignlove.com/) — logo design and visual identity stories.
 - 🆓 [Brand Guidelines](https://brandguide.tumblr.com/) — examples and references for visual identity guidelines.
+- 🆓 [DESIGN:OS Brand](https://github.com/jangtrinh/design-os-brand) — agent skill and CLI that take a brand brief to a logo, a label and a box and check them for print, Vietnamese type and food labels (source-available, PolyForm Shield).
 - 💎 [Brandfetch](https://brandfetch.com/) — discover brand logos, colors, and identity assets.
 
 ## UX Research and Testing
