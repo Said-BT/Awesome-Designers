@@ -26,7 +26,7 @@ Pricing and usage rights change often, so this list does not apply a blanket lic
 - **⏳ Free trial** — temporary access only; do not label it Free.
 - **⚪ Varies / check terms** — pricing or access differs by plan, asset, membership, or license; verify the specific item or provider.
 
-For assets, fonts, templates, photos, icons, and downloadable files, check the license on the individual item. Note attribution, commercial-use restrictions, redistribution limits, and any seat or subscription requirements. If pricing or licensing is unclear or varies by asset, leave the label out and link to the provider's terms. These labels are editorial guidance, not legal advice or a guarantee.
+For assets, fonts, templates, photos, icons, and downloadable files, check the license on the individual item. Note attribution, commercial-use restrictions, redistribution limits, and any seat or subscription requirements. If pricing or access is unclear or varies by plan, asset, membership, or license, use ⚪ Varies / check terms and link to the provider's terms. These labels are editorial guidance, not legal advice or a guarantee.
 
 ## Contents
 
@@ -161,18 +161,18 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 
 ### Additional UI Components and Design Systems
 
-- [Aceternity UI](https://ui.aceternity.com/) — animated React and Next.js components, sections, and landing-page blocks, with a free component collection and paid templates.
-- [daisyUI](https://daisyui.com/) — Tailwind CSS component library with semantic class names, themes, and ready-made interface elements.
-- [Float UI](https://floatui.com/) — free, open-source Tailwind CSS components and responsive website templates.
-- [Geist Design System](https://vercel.com/geist/introduction) — Vercel's design system covering interface components, colors, typography, and brand foundations.
-- [Konsta UI](https://konstaui.com/) — mobile UI components with iOS and Material Design styles for React, Vue, and Svelte.
-- [Page UI](https://pageui.dev/) — free, open-source landing-page components and templates for React and Tailwind CSS.
-- [Radix Themes](https://www.radix-ui.com/themes) — pre-styled React components built on accessible Radix primitives.
-- [Ruixen UI](https://ruixen.com/) — React sections and components for shadcn-based projects, with a free catalog and paid templates.
-- [Spectrum UI](https://ui.spectrumhq.in/docs) — open-source, animation-ready React components and blocks for dashboards and web applications.
-- [TailGrids](https://tailgrids.com/) — Tailwind CSS and React component library with reusable blocks, templates, and Figma resources.
-- [Once UI](https://once-ui.com/) — open-source design system for React and Next.js, with components, charts, and visual effects.
-- [Inspira UI](https://docs.inspira-ui.com/docs/en) — open-source animated components for Vue and Nuxt interfaces.
+- 💎 [Aceternity UI](https://ui.aceternity.com/) — animated React and Next.js components, sections, and landing-page blocks, with a free component collection and paid templates.
+- 🆓 [daisyUI](https://daisyui.com/) — Tailwind CSS component library with semantic class names, themes, and ready-made interface elements.
+- 🆓 [Float UI](https://floatui.com/) — free, open-source Tailwind CSS components and responsive website templates.
+- 🆓 [Geist Design System](https://vercel.com/geist/introduction) — Vercel's design system covering interface components, colors, typography, and brand foundations.
+- 🆓 [Konsta UI](https://konstaui.com/) — mobile UI components with iOS and Material Design styles for React, Vue, and Svelte.
+- 🆓 [Page UI](https://pageui.dev/) — free, open-source landing-page components and templates for React and Tailwind CSS.
+- 🆓 [Radix Themes](https://www.radix-ui.com/themes) — pre-styled React components built on accessible Radix primitives.
+- 💎 [Ruixen UI](https://ruixen.com/) — React sections and components for shadcn-based projects, with a free catalog and paid templates.
+- 🆓 [Spectrum UI](https://ui.spectrumhq.in/docs) — open-source, animation-ready React components and blocks for dashboards and web applications.
+- ⚪ [TailGrids](https://tailgrids.com/) — Tailwind CSS and React component library with reusable blocks, templates, and Figma resources.
+- 🆓 [Once UI](https://once-ui.com/) — open-source design system for React and Next.js, with components, charts, and visual effects.
+- 🆓 [Inspira UI](https://docs.inspira-ui.com/docs/en) — open-source animated components for Vue and Nuxt interfaces.
 
 
 ## Fonts and Typography
@@ -261,10 +261,10 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 
 ### Additional Icon Libraries and Logo Resources
 
-- [Lordicon](https://lordicon.com/) — animated icon library with thousands of free icons alongside premium collections.
-- [Pixelarticons](https://pixelarticons.com/) — pixel-art icon family with a free MIT-licensed collection and additional paid packs.
-- [SVGL](https://svgl.app/) — open-source collection of brand logos in SVG format for design and development projects.
-- [UXWing](https://uxwing.com/) — downloadable SVG and PNG icons for interface and web design; the provider states that its icons can be used commercially without attribution.
+- 💎 [Lordicon](https://lordicon.com/) — animated icon library with thousands of free icons alongside premium collections.
+- 💎 [Pixelarticons](https://pixelarticons.com/) — pixel-art icon family with a free MIT-licensed collection and additional paid packs.
+- 🆓 [SVGL](https://svgl.app/) — open-source collection of brand logos in SVG format for design and development projects.
+- 🆓 [UXWing](https://uxwing.com/) — downloadable SVG and PNG icons for interface and web design; the provider states that its icons can be used commercially without attribution.
 
 
 ## Photos, Videos and Stock Assets
@@ -350,8 +350,8 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 
 ### Additional Color Utilities
 
-- [ColorSpace](https://mycolor.space/) — generate color palettes and gradients from a selected color.
-- [OKLCH Color Picker](https://oklch.com/) — interactive color picker and converter for the OKLCH color space.
+- 🆓 [ColorSpace](https://mycolor.space/) — generate color palettes and gradients from a selected color.
+- 🆓 [OKLCH Color Picker](https://oklch.com/) — interactive color picker and converter for the OKLCH color space.
 
 
 ## Branding and Identity
@@ -399,8 +399,8 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 
 ### Additional Pattern Tools
 
-- [Patterninja](https://patterninja.com/) — browser-based pattern maker for combining images and creating repeatable designs.
-- [SVG Wave](https://svgwave.in/) — generate customizable SVG wave shapes and gradient backgrounds.
+- ⚪ [Patterninja](https://patterninja.com/) — browser-based pattern maker for combining images and creating repeatable designs.
+- 🆓 [SVG Wave](https://svgwave.in/) — generate customizable SVG wave shapes and gradient backgrounds.
 
 
 ## Inspiration and Portfolios
@@ -482,8 +482,8 @@ For assets, fonts, templates, photos, icons, and downloadable files, check the l
 
 ### Focused UI Inspiration Galleries
 
-- [CTA.gallery](https://www.cta.gallery/) — curated gallery of call-to-action designs, organized by type such as buttons, forms, navigation, and pricing.
-- [Navbar Gallery](https://www.navbar.gallery/) — searchable collection of website navigation examples, including mobile patterns and menu styles.
+- 🆓 [CTA.gallery](https://www.cta.gallery/) — curated gallery of call-to-action designs, organized by type such as buttons, forms, navigation, and pricing.
+- 🆓 [Navbar Gallery](https://www.navbar.gallery/) — searchable collection of website navigation examples, including mobile patterns and menu styles.
 
 
 ## Wireframing, Prototyping and Collaboration
@@ -562,7 +562,7 @@ These services provide free access to at least some of their listed material. �
 
 ### Additional Freebie Libraries
 
-- [Resource Boy](https://resourceboy.com/) — library of design downloads including mockups, fonts, textures, text effects, and graphic assets.
+- ⚪ [Resource Boy](https://resourceboy.com/) — library of design downloads including mockups, fonts, textures, text effects, and graphic assets.
 
 
 ## Design to Code
@@ -622,7 +622,7 @@ These services provide free access to at least some of their listed material. �
 
 ### Browser-Based 3D Design
 
-- [Tinkercad](https://www.tinkercad.com/) — free browser-based tool for 3D design, electronics, and code-based projects.
+- 🆓 [Tinkercad](https://www.tinkercad.com/) — free browser-based tool for 3D design, electronics, and code-based projects.
 
 
 ## Motion and Interactive Design
@@ -653,14 +653,14 @@ These services provide free access to at least some of their listed material. �
 
 ### Additional Accessibility Tools
 
-- [Coblis](https://www.color-blindness.com/coblis-color-blindness-simulator/) — simulate color-vision deficiencies on images, with processing performed locally in the browser.
-- [WAVE](https://wave.webaim.org/) — web accessibility evaluation tools that identify WCAG-related issues and support manual review.
+- 🆓 [Coblis](https://www.color-blindness.com/coblis-color-blindness-simulator/) — simulate color-vision deficiencies on images, with processing performed locally in the browser.
+- 🆓 [WAVE](https://wave.webaim.org/) — web accessibility evaluation tools that identify WCAG-related issues and support manual review.
 
 
 ## Motion and Interactive Design
 
-- [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) — local, MIT-licensed toolkit for assembling footage, adding captions, and rendering videos through a coding agent.
-- [Wan for ComfyUI](https://github.com/AceDataCloud/WanComfyUI) — adds nodes for drafting motion from a reference image and retrieving the completed clip in the same graph. (Metered generation.)
+- 🆓 [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) — local, MIT-licensed toolkit for assembling footage, adding captions, and rendering videos through a coding agent.
+- ⚪ [Wan for ComfyUI](https://github.com/AceDataCloud/WanComfyUI) — adds nodes for drafting motion from a reference image and retrieving the completed clip in the same graph. (Metered generation.)
 
 ## Learning and Tutorials
 
