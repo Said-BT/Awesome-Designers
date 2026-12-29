@@ -824,6 +824,47 @@ These services provide free access to at least some of their listed material. �
 - 🆓 [Identifont](https://www.identifont.com/) — identify typefaces through visual questions and characteristics.
 - ⚪ [WhatFontIs](https://www.whatfontis.com/) — identify fonts from images and visual samples.
 
+## Additional Design Resources — December 2026
+
+### Typography and Fonts
+
+- 🆓 [Type Foundry Directory](https://typefoundry.directory/) — independent directory of type foundries; individual font licenses and prices vary.
+- 🆓 [FontsArena](https://fontsarena.com/) — font discovery, free-font resources, and licensing guidance; verify the license for each individual typeface.
+
+### Design Systems and UI Components
+
+- 💳 [Design Systems Surf](https://designsystems.surf/) — explore and compare design-system foundations, components, patterns, and documentation.
+- 🆓 [The Component Gallery](https://component.gallery/) — explore real interface components and examples from established design systems.
+- ⚪ [MicroKit](https://microkit.co/) — React microinteractions and interface details, including animated buttons, tabs, hover effects, and forms; check component usage terms.
+
+### Motion and Interactive Design
+
+- 💎 [Transitions.dev](https://transitions.dev/) — CSS and React transitions with live previews and copy-ready examples.
+- 🆓 [Showreel.design](https://showreel.design/) — curated motion-design showreels from studios and creators; showcased work remains owned by its creators.
+- 💳 [MotionSites.ai](https://motionsites.ai/) — a gallery and resource for motion-rich websites, interactive experiences, and design prompts.
+
+### Accessibility and Design QA
+
+- 🆓 [wA11y Toolbox](https://wa11y.io/toolbox/) — accessibility toolkits, checklists, and resources for designers, developers, testers, and teams.
+
+### Design Inspiration and Resource Directories
+
+- 🆓 [Unikist](https://www.unikist.com/resources) — a broad directory of design tools and resources spanning UI kits, components, fonts, icons, illustration, accessibility, and motion.
+- 🆓 [Design Resources](https://designresourc.es/) — a searchable directory of design tools and websites across typography, accessibility, design systems, inspiration, and prototyping.
+- ⚪ [Stash](https://stash.cool/) — a curated creative directory for discovering tools, websites, typography, and visual resources.
+- 🆓 [Hello Hill — Inspiration Library](https://hellohill.com/inspiration/) — a filterable library of creative inspiration sources across branding, packaging, motion, typography, 3D, photography, and UI.
+- ⚪ [Bookmarks.design](https://www.bookmarks.design/) — a bookmark-style directory of design inspiration, tools, assets, and learning resources.
+- 🆓 [UIdotUX](https://www.uidotux.com/) — a categorized UI/UX resource directory with pricing filters and links to tools, icons, illustration, and accessibility resources.
+- 💎 [Curated.design](https://curated.design/) — browse real website sections and layouts organized by industry and visual style; optional paid access.
+
+### Creative Coding, Shaders, and 3D
+
+- 🆓 [The Book of Shaders](https://thebookofshaders.com/) — a practical introduction to fragment shaders, generative visuals, patterns, image processing, and 3D.
+- 🆓 [p5.js Web Editor](https://editor.p5js.org/) — create, share, and remix p5.js creative-coding sketches directly in the browser.
+- 🆓 [Three.js](https://threejs.org/) — JavaScript 3D library with documentation, examples, and tools for interactive web graphics.
+
+> **Pricing and licensing:** Badges describe access to the listed directory, tool, or learning resource—not blanket rights to every linked asset. Font, component, template, image, and third-party asset licenses can differ; check the provider's current terms before commercial use.
+
 ## Contributing
 
 Contributions are welcome. If you know a useful design tool, resource, plugin, learning material, or community that belongs here, please read the [contribution guidelines](CONTRIBUTING.md) before submitting a pull request. Please also follow the [Code of Conduct](CODE_OF_CONDUCT.md).
